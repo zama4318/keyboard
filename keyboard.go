@@ -1,4 +1,5 @@
 // Package keyboard reads user input from the keyboard.
+// Пакет keyboard читает пользовательский ввод из клавиатуры.
 package keyboard
 
 import (
